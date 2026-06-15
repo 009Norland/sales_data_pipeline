@@ -1,0 +1,101 @@
+transaction_id,date,customer_name,product,region,quantity,unit_price,status
+TXN-72439,2024-04-04,Carol Turner,Phone,North Africa,9,372.45,completed
+TXN-59435,2024-09-22,Andrew Meyers,Tablet,West Africa,10,245.86,pending
+TXN-28208,2024-12-25,Evan Bolton,Laptop,Southern Africa,2,1199.44,completed
+TXN-34066,2024-10-09,Gregory Orr,Phone,North Africa,9,782.47,completed
+TXN-26995,2024-10-31,Marcus Gonzalez,Tablet,Europe,4,455.18,completed
+TXN-28032,2024-11-16,Keith Warren,Tablet,North Africa,1,365.16,refunded
+TXN-91909,2024-08-24,Andrea Snyder,Charger,Asia,4,14.71,completed
+TXN-71018,2024-03-09,Kelly Yates,Headphones,East Africa,4,195.94,completed
+TXN-38791,2024-04-11,Kirk Benson,Tablet,Europe,2,558.0,pending
+TXN-97320,2024-08-01,Eric Long,Tablet,Asia,8,256.69,completed
+TXN-66106,2024-09-11,Michael Bishop,Phone,Asia,3,311.98,refunded
+TXN-56949,2024-01-26,Julie Fox,Tablet,East Africa,4,378.0,completed
+TXN-94919,2024-11-10,Megan Smith,Headphones,Southern Africa,9,142.54,pending
+TXN-47588,2024-05-05,Daniel Mack,Headphones,West Africa,8,55.61,completed
+TXN-85561,2024-09-14,Lindsay Mclean,Headphones,Southern Africa,2,65.6,completed
+TXN-73155,2024-11-21,Nathan Watts,Phone,Southern Africa,9,553.27,refunded
+TXN-23573,2024-11-19,Crystal Allen,Phone,North Africa,7,665.82,completed
+TXN-85949,2024-05-08,Kelly Miller,Charger,Europe,5,18.37,refunded
+TXN-43633,2024-11-20,Ms. Ashley Montgomery MD,Tablet,East Africa,3,699.78,pending
+TXN-80115,2024-06-28,Tiffany Ortega,Phone,Europe,2,887.37,completed
+TXN-63464,2024-06-08,Dale Hines,Laptop,West Africa,9,1089.37,completed
+TXN-80419,2024-11-15,Jerry Haley,Phone,Europe,9,394.71,completed
+TXN-60976,2024-08-30,Robert Reyes MD,Charger,Southern Africa,2,32.71,completed
+TXN-91088,2024-05-18,Steven Brown,Charger,West Africa,10,19.34,completed
+TXN-43695,2024-03-13,Peggy Guerrero,Charger,Europe,1,,completed
+TXN-67843,2024-03-17,Courtney Koch,Phone,Southern Africa,10,353.66,completed
+TXN-11726,2024-05-17,Antonio Chapman,Charger,Europe,4,19.46,completed
+TXN-16296,2024-11-11,Benjamin Gross,Headphones,Europe,3,267.11,completed
+TXN-96860,2024-01-28,Cory Anderson,Headphones,West Africa,8,164.79,refunded
+TXN-85930,2024-06-15,Cynthia Ewing,Phone,Asia,1,478.32,refunded
+TXN-55499,2024-09-14,Timothy Price,Phone,East Africa,3,661.22,refunded
+TXN-79164,2024-09-11,Mark Dudley,Tablet,East Africa,1,654.45,refunded
+TXN-27839,2024-10-10,Ruben Lee,Charger,East Africa,9,33.1,completed
+TXN-63248,2024-05-20,Todd Collier,Charger,North Africa,8,58.08,completed
+TXN-99138,2024-05-20,Eric Ryan,Phone,East Africa,1,414.12,completed
+TXN-13341,2024-09-01,Meghan Herrera,Charger,Southern Africa,8,37.26,completed
+TXN-64694,2024-11-28,James Henry,Tablet,North Africa,9,407.56,completed
+TXN-53217,2024-06-05,Jeremiah Romero,Charger,East Africa,2,49.4,completed
+TXN-37149,2024-06-11,Patricia Mendez,Charger,West Africa,4,30.35,completed
+TXN-92318,2024-08-04,Seth Fischer,Charger,East Africa,4,37.16,completed
+TXN-99674,2024-01-28,Charles Walker,Headphones,North Africa,8,241.16,completed
+TXN-62140,2024-04-25,Alexandra Massey,Phone,Southern Africa,8,626.67,completed
+TXN-53233,2024-07-04,Mike Wilson,Charger,East Africa,7,47.26,pending
+TXN-63895,2024-05-22,Anthony Gordon,Charger,Europe,3,18.03,pending
+TXN-93198,2024-02-10,Brandon Andrade,Phone,West Africa,10,441.5,pending
+TXN-43668,2024-03-23,Kristin Barajas,Charger,Europe,3,17.05,completed
+TXN-31253,2024-07-12,Jasmine Parks,Laptop,North Africa,9,1449.08,refunded
+TXN-13359,2024-10-06,Becky Sanchez,Headphones,Asia,2,104.57,completed
+TXN-87240,2024-06-26,Melanie Jordan,Tablet,East Africa,8,332.35,completed
+TXN-88068,2024-12-17,Hannah Jones,Phone,Europe,2,453.18,refunded
+TXN-90965,2024-04-20,Kirk Marsh,Laptop,West Africa,1,1482.14,completed
+TXN-83031,2024-11-29,Manuel Smith,Charger,West Africa,1,24.5,completed
+TXN-94008,2024-05-06,Julia Cochran,Phone,North Africa,8,854.03,pending
+TXN-84921,2024-08-13,Sarah Smith,Headphones,Asia,9,277.42,completed
+TXN-49480,2024-08-17,Donna Walsh,Headphones,Europe,10,76.49,completed
+TXN-50469,2024-12-11,Janet Wilson,Charger,Asia,8,59.48,completed
+TXN-81554,2024-12-06,Benjamin Russell,Laptop,North Africa,3,1292.27,refunded
+TXN-93629,2024-09-02,Steven Williams,Headphones,East Africa,10,109.73,pending
+TXN-72328,2024-05-29,Robert Villarreal,Headphones,North Africa,2,60.41,completed
+TXN-10319,2024-01-01,John Campos,Tablet,East Africa,1,398.8,completed
+TXN-57780,2024-02-14,Eric Johnson,Headphones,North Africa,10,188.61,refunded
+TXN-71049,2024-11-26,Jerry Lopez,Tablet,Europe,4,337.01,pending
+TXN-33968,2024-10-13,Miguel Mays,Tablet,Southern Africa,1,354.61,refunded
+TXN-17271,2024-02-25,Lawrence Acosta,Tablet,East Africa,9,518.88,completed
+TXN-14542,2024-03-17,Matthew Cruz,Headphones,Southern Africa,6,183.18,pending
+TXN-83639,2024-11-23,,Headphones,Asia,1,181.85,completed
+TXN-94780,2024-03-24,Kimberly Silva,Headphones,North Africa,2,71.77,completed
+TXN-52726,2024-10-14,Christopher Smith,Headphones,Southern Africa,2,52.7,completed
+TXN-92343,2024-10-27,William Nguyen,Tablet,Southern Africa,5,380.32,refunded
+TXN-99539,2024-02-01,,Phone,West Africa,4,688.22,pending
+TXN-54288,2024-02-09,Christopher Gonzalez,Phone,East Africa,2,613.52,refunded
+TXN-68650,2024-05-01,Lisa Middleton,Charger,North Africa,10,20.46,completed
+TXN-25762,2024-12-01,Dennis Miller,Tablet,Europe,8,251.97,refunded
+TXN-40900,2024-02-09,Ronald Martinez,Tablet,East Africa,9,251.75,completed
+TXN-39620,2024-03-26,Robert Ross,Charger,Asia,6,56.84,pending
+TXN-85270,2024-04-21,Joseph Oliver,Laptop,Southern Africa,1,1223.27,completed
+TXN-69194,2024-02-16,Nicholas Thompson,Laptop,Southern Africa,6,991.34,completed
+TXN-16646,2024-10-10,Stacy Reynolds,Phone,Europe,7,485.62,pending
+TXN-41230,2024-03-05,Nancy Owen,Laptop,Asia,7,867.18,completed
+TXN-56380,2024-03-09,Kevin Smith,Laptop,Asia,1,923.77,pending
+TXN-12352,2024-04-02,Maria Graham,Tablet,Europe,6,256.16,pending
+TXN-20587,2024-04-18,Riley Marquez,Phone,Southern Africa,2,502.88,completed
+TXN-11409,2024-10-13,Nicholas Dominguez,Headphones,North Africa,5,191.37,refunded
+TXN-63680,2024-01-07,Richard Neal,Tablet,Europe,2,224.02,completed
+TXN-34405,2024-07-07,Jessica Johnston,Tablet,Asia,6,496.55,refunded
+TXN-14246,2024-08-17,Jose Gibson,Charger,North Africa,5,54.35,completed
+TXN-42348,2024-09-03,Tricia Brooks,Headphones,North Africa,10,262.25,completed
+TXN-68183,2024-04-16,Troy Noble,Charger,East Africa,4,18.87,completed
+TXN-61858,2024-10-06,Janice Johnson,Charger,Europe,7,43.24,completed
+TXN-67614,2024-07-24,Andrew Landry,Headphones,Europe,8,233.89,pending
+TXN-77181,2024-09-06,Joseph Day,Laptop,East Africa,1,1301.98,completed
+TXN-92097,2024-06-01,Colin Chan,Phone,East Africa,8,595.14,completed
+TXN-10541,2024-11-16,Jonathan Logan,Tablet,East Africa,6,368.23,completed
+TXN-65911,2024-09-23,Richard Beasley,Tablet,Asia,9,626.75,completed
+TXN-28352,2024-11-13,Michael Smith,Headphones,North Africa,6,161.3,completed
+TXN-46767,2024-06-28,Olivia Deleon,Charger,Southern Africa,9,23.02,completed
+TXN-87179,2024-02-07,Bridget Price,Tablet,Asia,9,372.29,completed
+TXN-66161,2024-10-08,Christopher Odonnell,Charger,Southern Africa,7,20.1,completed
+TXN-23898,2024-01-26,Gina Sawyer,Phone,Asia,4,710.02,completed
+TXN-74745,2024-06-09,Miss Danielle Lopez DDS,Laptop,Southern Africa,1,1264.39,refunded
